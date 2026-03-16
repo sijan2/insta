@@ -1,0 +1,103 @@
+[{
+    "categoryName": "Normal",
+    "filters": [{
+        "filterName": "Normal",
+        "filterAction": "doNormalFilter",
+        "filterType": 0,
+        "previewImage": "filterExampleNormal.png"
+    }]
+},
+{
+    "categoryName": "Camera",
+    "filters": [{
+        "filterName": "X-Pro II",
+        "filterType": 1,
+        "filterAction": "doCrossProcessEffect",
+        "previewImage": "filterExampleCrossProcess.png"
+    },
+    {
+        "filterName": "Lo-fi",
+        "filterAction": "doLomoEffect",
+        "filterType": 2,
+        "previewImage": "filterExampleLomo.png"
+    },
+    {
+        "filterName": "Earlybird",
+        "filterAction": "doVintageFilmEffect",
+        "filterType": 3,
+        "previewImage": "filterExampleVintageFilm.png"
+    },
+    {
+        "filterName": "Sutro",
+        "filterAction": "doSutroEffect",
+        "filterType": 18,
+        "previewImage": "filterExampleSutro.png"
+    },
+    {
+        "filterName": "Toaster",
+        "filterAction": "doToasterEffect",
+        "filterType": 19,
+        "previewImage": "filterExampleToaster.png"
+    },
+    {
+        "filterName": "Brannan",
+        "filterAction": "doBrannanEffect",
+        "filterType": 22,
+        "previewImage": "filterExampleBrannan.png"
+    },    
+    {
+        "filterName": "Inkwell",
+        "filterAction": "doGrayscaleEffect",
+        "filterType": 10,
+        "previewImage": "filterExampleBW.png"
+    },
+    {
+        "filterName": "Walden",
+        "filterAction": "doWaldenEffect",
+        "filterType": 20,
+        "previewImage": "filterExampleWalden.png"
+    },
+    {
+        "filterName": "Hefe",
+        "filterAction": "doWeizenEffect",
+        "filterType": 21,
+        "previewImage": "filterExampleHefe.png"
+    },
+    {
+        "filterName": "Apollo",
+        "filterAction": "doLittleGreenMenEffect",
+        "filterType": 4,
+        "previewImage": "filterExampleLGM.png"
+    },
+    {
+        "filterName": "Poprocket",
+        "filterAction": "doPopRocksEffect",
+        "filterType": 5,
+        "previewImage": "filterExamplePopRocks.png"
+    },    
+    {
+        "filterName": "Nashville",
+        "filterAction": "doNapaEffect",
+        "filterType": 15,
+        "previewImage": "filterExampleNashville.png"
+    },
+    {
+        "filterName": "Gotham",
+        "filterAction": "doInkyEffect",
+        "filterType": 13,
+        "previewImage": "filterExampleInky.png"
+    },
+    {
+        "filterName": "1977",
+        "filterAction": "doHeatEffect",
+        "filterType": 14,
+        "previewImage": "filterExample1977.png"
+    },
+    {
+        "filterName": "Lord Kelvin",
+        "filterAction": "doMarsEffect",
+        "filterType": 16,
+        "previewImage": "filterExampleLordKelvin.png"
+    }
+]
+}]

@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>appleId</key>
+	<string>lovelesscafe@gmail.com</string>
+	<key>artistId</key>
+	<integer>389801255</integer>
+	<key>artistName</key>
+	<string>Burbn, Inc.</string>
+	<key>bundleShortVersionString</key>
+	<string>3.1.1</string>
+	<key>bundleVersion</key>
+	<string>3.1.1</string>
+	<key>copyright</key>
+	<string>2011 Burbn, Inc.</string>
+	<key>drmVersionNumber</key>
+	<integer>0</integer>
+	<key>fileExtension</key>
+	<string>.app</string>
+	<key>genre</key>
+	<string>Photo &amp; Video</string>
+	<key>genreId</key>
+	<integer>6008</integer>
+	<key>itemId</key>
+	<integer>389801252</integer>
+	<key>itemName</key>
+	<string>Instagram</string>
+	<key>kind</key>
+	<string>software</string>
+	<key>playlistArtistName</key>
+	<string>Burbn, Inc.</string>
+	<key>playlistName</key>
+	<string>Instagram</string>
+	<key>product-type</key>
+	<string>ios-app</string>
+	<key>purchaseDate</key>
+	<date>2012-10-20T16:38:55Z</date>
+	<key>rating</key>
+	<dict>
+		<key>content</key>
+		<string>Infrequent/Mild Sexual Content or Nudity , Infrequent/Mild Mature/Suggestive Themes , Infrequent/Mild Alcohol, Tobacco, or Drug Use or References and Infrequent/Mild Profanity or Crude Humor</string>
+		<key>label</key>
+		<string>12+</string>
+		<key>rank</key>
+		<integer>300</integer>
+		<key>system</key>
+		<string>itunes-games</string>
+	</dict>
+	<key>releaseDate</key>
+	<string>2010-10-06T08:12:41Z</string>
+	<key>s</key>
+	<integer>143441</integer>
+	<key>softwareIcon57x57URL</key>
+	<string>http://a281.phobos.apple.com/us/r1000/063/Purple/v4/8c/46/69/8c466926-debc-791b-c57d-6ba2d9e214fe/Icon.png</string>
+	<key>softwareIconNeedsShine</key>
+	<false/>
+	<key>softwareSupportedDeviceIds</key>
+	<array>
+		<integer>1</integer>
+	</array>
+	<key>softwareVersionBundleId</key>
+	<string>com.burbn.instagram</string>
+	<key>softwareVersionExternalIdentifier</key>
+	<integer>11064070</integer>
+	<key>softwareVersionExternalIdentifiers</key>
+	<array>
+		<integer>2948163</integer>
+		<integer>3091092</integer>
+		<integer>3107891</integer>
+		<integer>3171975</integer>
+		<integer>3194579</integer>
+		<integer>3240261</integer>
+		<integer>3325704</integer>
+		<integer>3356577</integer>
+		<integer>3468711</integer>
+		<integer>3519385</integer>
+		<integer>3548823</integer>
+		<integer>3578269</integer>
+		<integer>3632790</integer>
+		<integer>3673328</integer>
+		<integer>3698528</integer>
+		<integer>3741651</integer>
+		<integer>3773716</integer>
+		<integer>3816230</integer>
+		<integer>4026022</integer>
+		<integer>4182734</integer>
+		<integer>4403992</integer>
+		<integer>4462781</integer>
+		<integer>4580572</integer>
+		<integer>4826269</integer>
+		<integer>5130772</integer>
+		<integer>6076982</integer>
+		<integer>6377164</integer>
+		<integer>6507571</integer>
+		<integer>6896150</integer>
+		<integer>7061260</integer>
+		<integer>8328452</integer>
+		<integer>8948508</integer>
+		<integer>9866833</integer>
+		<integer>10179810</integer>
+		<integer>10910278</integer>
+		<integer>11064070</integer>
+	</array>
+	<key>vendorId</key>
+	<integer>428156</integer>
+	<key>versionRestrictions</key>
+	<integer>16843008</integer>
+</dict>
+</plist>
